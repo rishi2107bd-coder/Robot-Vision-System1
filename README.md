@@ -1,44 +1,95 @@
-# Robot Vision System
+# 🤖 Robot Vision System
 
-An ongoing computer vision project developed as part of a larger humanoid robotics project.
+**An Experimental Computer Vision Project for Humanoid Robotics**
 
-## Project Overview
+The Robot Vision System is an ongoing robotics development project focused on helping a humanoid robot perceive and understand its surrounding environment through a camera.
 
-The goal is to develop a vision system that can help a humanoid robot understand its surroundings through a camera.
+The long-term objective is to develop a vision system that can identify objects, understand scenes, interpret environmental changes, and eventually support robot navigation and interaction.
 
-## Current Development
+## 🎯 Project Objectives
 
-- Webcam-based image capture
-- Object detection
-- Scene understanding
-- Motion understanding experiments
-- Monocular visual odometry experiments
-- ChArUco camera calibration
+- Develop camera-based environmental perception.
+- Detect and identify objects.
+- Understand scenes and surroundings.
+- Explore visual motion analysis.
+- Experiment with camera calibration and visual odometry.
+- Work towards integrating vision with robotic systems.
 
-## Technologies
+## 🚀 Current Development
+
+The project currently includes development and experiments involving:
+
+- **Webcam Input:** Capturing live camera frames.
+- **Object Detection:** Detecting objects in the camera view.
+- **Scene Understanding:** Analysing visual surroundings.
+- **Motion Understanding:** Exploring movement-related visual information.
+- **Camera Calibration:** Working with ChArUco calibration.
+- **Visual Odometry:** Experimenting with monocular camera movement estimation.
+
+## 🛠️ Technologies Used
 
 - Python
 - OpenCV
 - PyTorch
 - YOLO-World
 - MobileCLIP
+- Pillow (PIL)
 
-## Development Status
+## 🧠 System Development Roadmap
 
-This project is under active development. Mapping, reliable localization, SLAM, and integration with robot movement are future development goals, not completed features.
+The project is being developed in stages.
 
-## Future Goals
+### Stage 1 — Visual Perception
+- Camera input
+- Object detection
+- Scene understanding
 
-- Improve environmental mapping
-- Develop reliable localization
-- Explore SLAM
-- Integrate vision with robot control
-- Test the system on a humanoid robot
+### Stage 2 — Camera Understanding
+- Camera calibration
+- Visual motion analysis
+- Monocular visual odometry experiments
 
-## Contributions
+### Stage 3 — Environmental Mapping
+- Explore visual mapping
+- Improve camera-based localization
+- Investigate SLAM techniques
 
-Suggestions and feedback are welcome.
+### Stage 4 — Robotics Integration
+- Explore ROS 2 integration
+- Connect environmental perception with robot control
+- Test perception-to-action workflows in a controlled environment
 
-## Disclaimer
+*The later stages are development goals and are not yet completed.*
 
-This repository contains an experimental robotics research project. Features and performance may change as development continues.
+## 📂 Repository Contents
+
+- `README.md` — Project overview and documentation.
+- `Robot_Vision_Portable_V21.zip` — Uploaded project package.
+
+## 💻 Installation and Usage
+
+This repository currently provides the project package for download.
+
+Installation instructions and a verified dependency list will be added after testing the package on a clean Python environment.
+
+The project may require Python libraries, compatible versions, model files, and internet access for initial setup.
+
+## 🔮 Future Vision
+
+The long-term vision is to develop a humanoid robot capable of understanding its environment through computer vision and using that information to support safe, supervised robotic movement and tasks.
+
+## 🤝 Feedback and Contributions
+
+Suggestions, feedback, and technical discussions are welcome.
+
+If you are interested in computer vision, artificial intelligence, Python, or robotics, feel free to explore the project.
+
+## ⚠️ Project Status
+
+This is an experimental project under active development. Features, performance, and architecture may change as development progresses.
+
+---
+
+**Developed as an independent robotics learning and research project.**
+
+#Robotics #ComputerVision #ArtificialIntelligence #Python #OpenCV #HumanoidRobotics
