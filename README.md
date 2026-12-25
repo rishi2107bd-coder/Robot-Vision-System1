@@ -1,5 +1,5 @@
+![Robot Vision System](Robot%20Vision%20System%20Banner.png)
 # 🤖 Robot Vision System
-
 **An Experimental Computer Vision Project for Humanoid Robotics**
 
 The Robot Vision System is an ongoing robotics development project focused on helping a humanoid robot perceive and understand its surrounding environment through a camera.
